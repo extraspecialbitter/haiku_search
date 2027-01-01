@@ -9,8 +9,8 @@ if len(sys.argv) < 2:
 
 year = int(sys.argv[1])
 
-if year < 1999 or year > 2026:
-    raise ValueError("Year must be between 1999 and 2026.")
+if year < 1999 or year > 2027:
+    raise ValueError("Year must be between 1999 and 2027.")
 
 table = "archive_{}".format(year)
 
